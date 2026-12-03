@@ -33,3 +33,11 @@ Authored technical community articles by Shen Xu. Community publication does not
 - **Databricks Community:** [Beyond Chat History: Designing Portable Memory and Decision Boundaries for Enterprise AI Agents](https://community.databricks.com/t5/community-articles/beyond-chat-history-designing-portable-memory-and-decision/td-p/172381) — memory, portability and decision boundaries.
 - **IBM TechXchange Community (October 13, 2026):** [Decision Authority in AI Agents: Why Context Matters More Than Automation](https://community.ibm.com/community/user/blogs/shen-xu/2026/10/13/decision-authority-in-ai-agents) — distinguishes automation from delegated decision authority, contextual judgment from permission, and agent memory from binding instructions.
 - **DEV Community:** [Portable AI Agent Memory: What Should Move When Users Switch Agents?](https://dev.to/shen_xu/portable-ai-agent-memory-what-should-move-when-users-switch-agents-900) — implementation and design considerations.
+
+## Related book — bibliographic and retail listings
+
+**Shen Xu.** *From Search to Agentic Commerce: Attribution Collapse, Agentic Search, Decision Authority, and A2A Markets*. Eliva Press, 2026. ISBN 9789999353236.
+
+[Publisher](https://www.elivapress.com/en/book/book-7580878807) · [Readings (Australia) — bookseller listing](https://www.readings.com.au/product/9789999353236/from-search-to-agentic-commerce--shen-xu--2026--9789999353236) · [Orell Füssli (Switzerland) — bookseller listing](https://www.orellfuessli.ch/shop/home/artikeldetails/A1082392009) · [ThriftBooks (United States) — bookseller listing](https://www.thriftbooks.com/w/from-search-to-agentic-commerce-attribution-collapse-agentic-search-decision-authority-and-a2a-markets_shen-xu/60822373/) · [Fishpond (Australia) — bookseller listing](https://www.fishpond.com.au/Books/From-Search-to-Agentic-Commerce-Shen-Xu/9789999353236)
+
+These retail listings document bibliographic discoverability and distribution channels, not sales figures, independent reviews, or academic endorsement.
